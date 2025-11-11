@@ -127,15 +127,15 @@ if __name__ == "__main__":
 
     print("🔹 Running Transform_records...")
     df_master = Transform_records(conn)
-    print(df_master.head(), "\n")
+    print(df_master, "\n")
 
     print("🔹 Running Validate_Balances...")
     df_invalid = validate_balances(conn)
-    print(df_invalid.head(), "\n")
+    print(df_invalid, "\n")
 
     print("🔹 Running Generate_report...")
     df_summary = generate_report(conn)
-    print(df_summary.head(), "\n")
+    print(df_summary, "\n")
 
     conn.close()
     print("✅ All queries executed successfully!")
